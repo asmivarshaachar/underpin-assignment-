@@ -22,6 +22,8 @@ Assets/scripts/ArcadeLayout.cs lays out and colours the screen (panel, buttons, 
 
 Assets/UI/Resources holds the machine, lever and symbol art from the assignment pack. Assets/Sounds/Resources holds the sound effects and the music loop.
 
+The reels, lever and win flash are animated in code (coroutines in SlotMachine.cs), so the project needs no Prefabs or Animations folders.
+
 ## Credits
 
 The idea, design and testing are mine. I used ChatGPT and Claude to help write and fix the code and polish the visuals.
