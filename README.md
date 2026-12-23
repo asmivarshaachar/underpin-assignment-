@@ -32,4 +32,4 @@ Open Assets/Scenes/SlotMachine.unity in Unity 6.6. Press Play. The UI is generat
 
 Cabinet, background, lever, reel windows and symbols come from the assignment pack. Audio cues and the loop are synthesized. AI assistance was used for reference code, audio and documentation.
 
-[Replace this line with your own implementation decisions, actual test results, editor and browser versions, and known limitations before publishing.]
+
