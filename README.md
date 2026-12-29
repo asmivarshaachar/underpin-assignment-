@@ -1,5 +1,9 @@
 # Neon Arcade | Jackpot
 
+![Jackpot gameplay](jackpot.jpg)
+
+▶ **[Watch the gameplay video](Jackpot_demo.mp4)**
+
 A three-reel slot machine made in Unity 6. Match three identical symbols on the centre row to win. Virtual credits only.
 
 ## How to run
@@ -27,3 +31,7 @@ The reels, lever and win flash are animated in code (coroutines in SlotMachine.c
 ## Credits
 
 The idea, design and testing are mine. I used ChatGPT and Claude to help write and fix the code and polish the visuals.
+
+## License
+
+Copyright © 2026 Varsha B S Acharya. All rights reserved. This code is shared for viewing only; see [LICENSE](LICENSE). Please don't copy or reuse it without my written permission.
